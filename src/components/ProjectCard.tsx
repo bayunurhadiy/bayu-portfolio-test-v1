@@ -7,6 +7,7 @@ import {
   MapPin,
 } from "lucide-react";
 import type { PortfolioProject } from "@/data/portfolio";
+import { withBasePath } from "@/lib/assetPath";
 import { MiniDataChart } from "./MiniDataChart";
 
 interface ProjectCardProps {
@@ -68,7 +69,7 @@ export function ProjectCard({
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={leadFrame.src}
+                src={withBasePath(leadFrame.src)}
                 alt={leadFrame.title}
                 className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
               />
@@ -110,7 +111,7 @@ export function ProjectCard({
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={project.video.stillSrc}
+                src={withBasePath(project.video.stillSrc)}
                 alt={project.title}
                 className="aspect-video w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
               />

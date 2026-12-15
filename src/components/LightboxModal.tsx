@@ -10,6 +10,7 @@ import {
   X,
 } from "lucide-react";
 import type { PortfolioProject } from "@/data/portfolio";
+import { withBasePath } from "@/lib/assetPath";
 
 interface LightboxModalProps {
   project: PortfolioProject | null;
@@ -88,7 +89,7 @@ export function LightboxModal({ project, onClose }: LightboxModalProps) {
             <div className="relative bg-[#141413] lg:col-span-8">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={activeFrame.src}
+                src={withBasePath(activeFrame.src)}
                 alt={activeFrame.title}
                 className="max-h-[64vh] w-full object-contain"
               />
@@ -193,7 +194,7 @@ export function LightboxModal({ project, onClose }: LightboxModalProps) {
                       >
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
-                          src={frame.src}
+                          src={withBasePath(frame.src)}
                           alt={frame.title}
                           className="h-16 w-full object-cover"
                         />
@@ -213,7 +214,7 @@ export function LightboxModal({ project, onClose }: LightboxModalProps) {
               <div className="relative aspect-video w-full overflow-hidden">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={project.video.stillSrc}
+                  src={withBasePath(project.video.stillSrc)}
                   alt={project.title}
                   className={`h-full w-full object-cover transition-all duration-300 ${
                     colorView === "log"
