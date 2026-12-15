@@ -1,0 +1,6 @@
+:HL["/bayu-portfolio-test-v1/_next/static/chunks/2k74zs-dzby9l.css","style"]
+:HL["/bayu-portfolio-test-v1/_next/static/media/237858b39a32779d-s.p.2cyn07wtgehh0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/bayu-portfolio-test-v1/_next/static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/bayu-portfolio-test-v1/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"HZM8F5lTp72Um3UJyvh6M","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
