@@ -1,26 +1,71 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-alabaster: #faf9f6;
+  --surface-stone: #f1efea;
+  --surface-elevated: #ffffff;
+  --ink-charcoal: #141413;
+  --ink-muted: #5c5b57;
+  --ink-subtle: #82807a;
+  --border-hairline: #e2dfd7;
+  --border-strong: #c9c4b8;
+  --accent-terracotta: #d95d39;
+  --accent-terracotta-hover: #be4d2c;
+  --accent-slate: #2a4d3e;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: var(--bg-alabaster);
+  --color-foreground: var(--ink-charcoal);
+  --color-surface: var(--surface-stone);
+  --color-accent: var(--accent-terracotta);
+  --color-slate: var(--accent-slate);
+  --color-border: var(--border-hairline);
+  --font-display: var(--font-space-grotesk);
+  --font-sans: var(--font-plus-jakarta);
+  --font-mono: var(--font-jetbrains-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-alabaster);
+  color: var(--ink-charcoal);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-alabaster);
+  color: var(--ink-charcoal);
+  font-family: var(--font-plus-jakarta), system-ui, -apple-system, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: #d95d39;
+  color: #faf9f6;
+}
+
+@keyframes editorialFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-editorial-in {
+  animation: editorialFadeIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.studio-grid-bg {
+  background-image: linear-gradient(
+      to right,
+      rgba(20, 20, 19, 0.035) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(20, 20, 19, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
 }
